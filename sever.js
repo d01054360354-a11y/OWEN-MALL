@@ -953,7 +953,7 @@ const HTML = [
   " document.querySelectorAll('section').forEach(s => s.classList.remove('active'));",
   " document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));",
   " const sec = document.getElementById('tab-' + tab); if (sec) sec.classList.add('active');",
-  ' const btn = document.querySelector(\'nav button[data-tab="\' + tab + \'"]\'); if (btn) btn.classList.add('active');',
+  ' const btn = document.querySelector(\'nav button[data-tab="\' + tab + \'"]\'); if (btn) btn.classList.add(\'active\');',
   " if (tab === 'orders') refreshOrders();",
   " if (tab === 'ip') refreshLinks();",
   " if (tab === 'accounts') refreshAccounts();",
